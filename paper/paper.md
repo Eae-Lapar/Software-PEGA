@@ -15,16 +15,19 @@ authors:
     affiliation: 1
 
   - name: Iara da Silva
-    orcid: 0000-0000-0000-0000
+    orcid: 0000-0003-1306-5906
     affiliation: 1
 
   - name: Sergio Ibarra
-    orcid: 0000-0000-0000-0000
-    affiliation: 1
+    orcid: 0000-0002-3162-1905
+    affiliation: 2
 
 affiliations:
-  - name: Universidade Tecnológica Federal do Paraná, Brazil
+  - name: Institution Name, Londrina, Paraná, Brazil
     index: 1
+
+  - name: Institute of Astronomy, Geophysics and Atmospheric Sciences (IAG), University of São Paulo (USP), São Paulo, Brazil
+    index: 2
 
 date: -- December ----
 bibliography: paper.bib
